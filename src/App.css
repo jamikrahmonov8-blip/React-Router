@@ -1,0 +1,20 @@
+.ant-card {
+  background: #0b0b0b !important;
+}
+
+.ant-collapse {
+  border: none !important;
+}
+
+.ant-collapse-item {
+  border: none !important;
+}
+
+.ant-collapse-header {
+  color: white !important;
+}
+
+.ant-collapse-content {
+  background: #0b0b0b !important;
+  border-top: 1px solid #111 !important;
+}
